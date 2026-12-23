@@ -33,7 +33,7 @@
 		"commander": "15.1.0",
 		"eslint": "9.39.5",
 		"eslint-config-next": "15.5.31",
-		"eslint-config-prettier": "10.1.8",
+		"eslint-config-prettier": "10.2.0",
 		"eslint-plugin-no-only-tests": "3.4.0",
 		"eslint-plugin-perfectionist": "4.15.1",
 		"eslint-plugin-prettier": "5.5.7",
