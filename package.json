@@ -39,7 +39,7 @@
 		"eslint-plugin-prettier": "5.5.7",
 		"feed": "4.2.2",
 		"husky": "9.1.7",
-		"lint-staged": "15.5.2",
+		"lint-staged": "17.7.1",
 		"mdast-util-to-string": "4.0.0",
 		"mdx-annotations": "0.1.4",
 		"motion": "10.18.0",
